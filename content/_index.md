@@ -203,6 +203,7 @@ sections:
   - block: collection
     content:
       title: Publications
+      subtitle: [SEE ALL PUBLICATIONS >](./publication/)
       # text: |-
       #   {{% callout note %}}
       #   Quickly discover relevant content by [filtering publications](./publication/).
@@ -211,7 +212,6 @@ sections:
         folders:
           - publication
         exclude_featured: true
-        text: [SEE ALL PUBLICATIONS >](./publication/)
     design:
       columns: '2'
       view: citation
