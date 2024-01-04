@@ -39,7 +39,7 @@ sections:
   - block: about.biography
     id: about
     content:
-      title: Biography
+      title: About me
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
   # - block: skills
@@ -202,7 +202,7 @@ sections:
   #     view: card
   - block: collection
     content:
-      title: Recent Publications
+      title: Publications
       # text: |-
       #   {{% callout note %}}
       #   Quickly discover relevant content by [filtering publications](./publication/).
@@ -211,8 +211,7 @@ sections:
         folders:
           - publication
         exclude_featured: true
-      text: |-
-        [SEE ALL PUBLICATIONS >](./publication/)
+        text: [SEE ALL PUBLICATIONS >](./publication/)
     design:
       columns: '2'
       view: citation
