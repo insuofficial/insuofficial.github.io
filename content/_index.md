@@ -203,7 +203,7 @@ sections:
   - block: collection
     content:
       title: Publications
-      subtitle: [SEE ALL PUBLICATIONS >](./publication/)
+      # subtitle: [SEE ALL PUBLICATIONS >](./publication/)
       # text: |-
       #   {{% callout note %}}
       #   Quickly discover relevant content by [filtering publications](./publication/).
