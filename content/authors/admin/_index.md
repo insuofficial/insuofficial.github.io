@@ -60,12 +60,12 @@ skills:
         description: ''
         percent: 80
         icon: code
-        icon_pack: fab
+        icon_pack: fas
       - name: Verilog
         description: ''
         percent: 80
         icon: microchip
-        icon_pack: fab
+        icon_pack: fas
   - name: Hobbies
     color: '#eeac02'
     color_border: '#f0bf23'
