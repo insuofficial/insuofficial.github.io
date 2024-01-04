@@ -241,9 +241,9 @@ sections:
       # phone: 888 888 88 88
       # appointment_url: 'https://calendly.com'
       address:
-        street: Room 411, Engineering Research Park, Yonsei University, 50 Yonsei-ro
-        city: Sinchon-dong
-        region: Seoul
+        street: Room 411, Engineering Research Park, Yonsei University, 50 Yonsei-ro, Sinchon-dong
+        city: Seoul
+        region: South Korea
         postcode: '03722'
         country: South Korea
         country_code: KR
