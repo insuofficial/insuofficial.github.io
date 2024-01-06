@@ -26,8 +26,8 @@ publishDate: '2022-08-23T00:00:00Z'
 publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
-publication: In *2022 ACM/IEEE 59th Design Automation Conference*
-publication_short: In *DAC `22*
+publication: *2022 59th ACM/IEEE Design Automation Conference (DAC)*
+publication_short: *2022 59th ACM/IEEE Design Automation Conference (DAC)*
 
 abstract: Deep Neural Networks (DNNs) surpass the human-level performance on specific tasks. The outperforming capability accelerate an adoption of DNNs to safety-critical applications such as autonomous vehicles and medical diagnosis. Millions of parameters in DNN requires a high memory capacity. A process technology scaling allows increasing memory density, however, the memory reliability confronts significant reliability issues causing errors in the memory. This can make stored weights in memory erroneous. Studies show that the erroneous weights can cause a significant accuracy loss. This motivates research on fault-tolerant DNN architectures. Despite of these efforts, DNNs are still vulnerable to errors, especially error in DNN classifier. In the worst case, because a classifier in convolutional neural network (CNN) is the last stage determining an input class, a single error in the classifier can cause a significant accuracy drop. To enhance the fault tolerance in CNN, this paper proposes a novel bipolar vector classifier which can be easily integrated with any CNN structures and can be incorporated with other fault tolerance approaches. Experimental results show that the proposed method stably maintains an accuracy with a high bit error rate up to 10−3 in the classifier.
 
@@ -45,7 +45,7 @@ featured: true
 #   url: http://example.org
 
 url_pdf: 'https://dl.acm.org/doi/pdf/10.1145/3489517.3530498'
-url_code: 'https://github.com/insuofficial'
+url_code: ''
 url_dataset: ''
 url_poster: ''
 url_project: ''
