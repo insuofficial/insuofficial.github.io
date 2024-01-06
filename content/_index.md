@@ -204,7 +204,7 @@ sections:
     content:
       title: Publications
       subtitle: |-
-        [SEE ALL PUBLICATIONS >](./publication/)
+          [SEE ALL PUBLICATIONS >](./publication/)
       # subtitle: [SEE ALL PUBLICATIONS >](./publication/)
       # text: |-
       #   {{% callout note %}}
