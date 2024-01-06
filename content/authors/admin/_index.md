@@ -36,12 +36,9 @@ interests:
 # Education to show in About widget
 education:
   courses:
-    # - course: PhD in Electrical and Electronic Engineering
-    #   institution: Yonsei University
-    #   year: 2027
-    - course: MS in Electrical and Electronic Engineering
+    - course: PhD in Electrical and Electronic Engineering
       institution: Yonsei University
-      year: 2025
+      year: 2027 (Expected)
     - course: BS in Electrical and Electronic Engineering
       institution: Yonsei University
       year: 2023
@@ -94,18 +91,21 @@ social:
   - icon: envelope
     icon_pack: fas
     link: '/#contact'
-  - icon: twitter
-    icon_pack: fab
-    link: https://twitter.com/GeorgeCushen
-    label: Follow me on Twitter
-    display:
-      header: true
-  - icon: graduation-cap # Alternatively, use `google-scholar` icon from `ai` icon pack
-    icon_pack: fas
-    link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
+  # - icon: twitter
+  #   icon_pack: fab
+  #   link: https://twitter.com/GeorgeCushen
+  #   label: Follow me on Twitter
+  #   display:
+  #     header: true
+  # - icon: graduation-cap # Alternatively, use `google-scholar` icon from `ai` icon pack
+  #   icon_pack: fas
+  #   link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
+  - icon: google-scholar
+    icon_pack: ai
+    link: https://scholar.google.com/citations?user=uNNs6RsAAAAJ&hl=ko
   - icon: github
     icon_pack: fab
-    link: https://github.com/gcushen
+    link: https://github.com/insuofficial
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/
@@ -120,5 +120,5 @@ social:
 highlight_name: true
 ---
 
-Chien Shiung Wu is a professor of artificial intelligence at the Stanford AI Lab. Her research interests include distributed robotics, mobile computing and programmable matter. She leads the Robotic Neurobiology group, which develops self-reconfiguring robots, systems of self-organizing robots, and mobile sensor networks.
+I am a second-year Ph.D. student at Yonsei University, advised by Prof. Joon-sung Yang. My research interests include AI accelerators and deep learning algorithms, with a specific focus on enhancing accelerator efficincy through techniques such as quantization. Additionally, I have been investigating memory reliability to improve the fault-tolerance of Deep Neural Networks (DNNs).
 {style="text-align: justify;"}
