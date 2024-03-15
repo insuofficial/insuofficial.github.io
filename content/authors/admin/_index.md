@@ -17,7 +17,7 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Ph.D. Student in AI and  Computer Architecture
+role: Ph.D. Student in \n AI and Computer Architecture
 
 # Organizations/Affiliations to show in About widget
 organizations:
