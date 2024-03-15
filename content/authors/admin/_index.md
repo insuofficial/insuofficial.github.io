@@ -77,7 +77,7 @@ skills:
       - name: Tennis
         description: ''
         percent: 80
-        icon: tennis
+        icon: general/tennis
         icon_pack: custom
       - name: Games
         description: ''
