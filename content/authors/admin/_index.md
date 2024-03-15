@@ -17,7 +17,7 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Ph.D. Student in Computer Architecture
+role: Ph.D. Student in AI and Computer Architecture
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -50,7 +50,7 @@ skills:
     items:
       - name: Python
         description: ''
-        percent: 90
+        percent: 100
         icon: python
         icon_pack: fab
       - name: C/C++
@@ -67,20 +67,20 @@ skills:
     color: '#eeac02'
     color_border: '#f0bf23'
     items:
-      - name: Hiking
-        description: ''
-        percent: 60
-        icon: person-hiking
-        icon_pack: fas
-      - name: Cats
+      - name: Programming
         description: ''
         percent: 100
-        icon: cat
+        icon: terminal
         icon_pack: fas
-      - name: Photography
+      - name: Tennis
         description: ''
-        percent: 80
-        icon: camera-retro
+        percent: 100
+        icon: tennis-ball
+        icon_pack: fas
+      - name: Games
+        description: ''
+        percent: 50
+        icon: gamepad
         icon_pack: fas
 
 # Social/Academic Networking
@@ -112,9 +112,9 @@ social:
   # Link to a PDF of your resume/CV.
   # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.yaml`,
   # and uncomment the lines below.
-  - icon: file-pdf
-    icon_pack: fas
-    link: uploads/resume.pdf
+  # - icon: file-pdf
+  #   icon_pack: fas
+  #   link: uploads/resume.pdf
 
 # Highlight the author in author lists? (true/false)
 highlight_name: true
