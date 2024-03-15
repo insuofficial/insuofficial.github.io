@@ -17,7 +17,7 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Ph.D. Student in AI and Computer Architecture
+role: Ph.D. Student in AI and  Computer Architecture
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -74,9 +74,9 @@ skills:
         icon_pack: fas
       - name: Tennis
         description: ''
-        percent: 100
-        icon: tennis-ball
-        icon_pack: fas
+        percent: 80
+        icon: tennis
+        icon_pack: custom
       - name: Games
         description: ''
         percent: 50
