@@ -1,5 +1,5 @@
 ---
-title: 'ViT-slice: End-to-end Vision Transformer Accelerator with Bit-slice Algorithm'
+title: 'ViT-slice\: End-to-end Vision Transformer Accelerator with Bit-slice Algorithm'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
