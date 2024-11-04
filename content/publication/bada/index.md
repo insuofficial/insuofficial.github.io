@@ -18,7 +18,7 @@ date: ''
 doi: ''
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2024-011-03T00:00:00Z'
+publishDate: '2024-11-03T00:00:00Z'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -27,7 +27,7 @@ publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
 publication: 2025 IEEE International Symposium on High-Performance Computer Architecture (HPCA)
-publication_short: HPCA'25
+publication_short: 2025 IEEE International Symposium on High-Performance Computer Architecture (HPCA)
 
 abstract: 
 
