@@ -15,7 +15,7 @@ authors:
 #   - 'Equal contribution'
 #   - 'Equal contribution'
 
-date: '2023-07-12T00:00:00Z'
+date: '2023-09-15T00:00:00Z'
 doi: '10.1109/DAC56929.2023.10247670'
 
 # Schedule page publish date (NOT publication's date).
