@@ -44,7 +44,7 @@ featured: false
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: 'https://dl.acm.org/doi/abs/10.1145/3649329.3655955'
+url_pdf: 'https://dl.acm.org/doi/pdf/10.1145/3649329.3655955'
 url_code: ''
 url_dataset: ''
 url_poster: ''
