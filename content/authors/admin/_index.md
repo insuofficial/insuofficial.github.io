@@ -120,5 +120,5 @@ social:
 highlight_name: true
 ---
 
-I am a second-year Ph.D. student at Yonsei University, advised by Prof. Joon-sung Yang. My research interests include AI accelerators and deep learning algorithms, with a specific focus on enhancing accelerator efficincy through techniques such as quantization. Additionally, I have been investigating memory reliability to improve the fault-tolerance of Deep Neural Networks (DNNs).
+I am a third-year Ph.D. student at Yonsei University, advised by Professor Joon-sung Yang. My research interests include AI accelerators and deep learning algorithms, with a specific focus on improving accelerator efficiency through techniques such as quantization. Additionally, I have been investigating memory reliability to enhance the fault tolerance of Deep Neural Networks (DNNs).
 {style="text-align: justify;"}
