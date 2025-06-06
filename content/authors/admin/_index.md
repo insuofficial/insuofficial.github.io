@@ -38,7 +38,7 @@ education:
   courses:
     - course: PhD in Electrical and Electronic Engineering
       institution: Yonsei University
-      year: 2027 (Expected)
+      year: 2026 (Expected)
     - course: BS in Electrical and Electronic Engineering
       institution: Yonsei University
       year: 2023
