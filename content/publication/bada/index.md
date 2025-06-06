@@ -15,7 +15,7 @@ authors:
 #   - 'Equal contribution'
 
 date: '2025-03-01T00:00:00Z'
-doi: ''
+doi: '10.1109/HPCA61900.2025.00067'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2024-11-03T00:00:00Z'
