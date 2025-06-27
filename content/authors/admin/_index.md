@@ -103,12 +103,12 @@ social:
   - icon: google-scholar
     icon_pack: ai
     link: https://scholar.google.com/citations?user=uNNs6RsAAAAJ&hl=ko
-  - icon: github
-    icon_pack: fab
-    link: https://github.com/insuofficial
-  # - icon: linkedin
+  # - icon: github
   #   icon_pack: fab
-  #   link: https://www.linkedin.com/
+  #   link: https://github.com/insuofficial
+  - icon: linkedin
+    icon_pack: fab
+    link: https://www.linkedin.com/in/insuofficial
   # Link to a PDF of your resume/CV.
   # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.yaml`,
   # and uncomment the lines below.
