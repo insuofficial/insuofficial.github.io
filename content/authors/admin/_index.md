@@ -17,15 +17,15 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Ph.D. Student in AI / Computer Architecture
+role: Ph.D. Candidate | AI Accelerators & Computer Architecture
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: DATES Lab, Yonsei University
+  - name: DATES Lab @ Yonsei University
     url: https://dates.yonsei.ac.kr/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include AI/ML, AI accelerator and memory reliability.
+bio: My research interests include AI/ML, AI accelerators and memory reliability.
 
 # Interests to show in About widget
 interests:
@@ -120,5 +120,6 @@ social:
 highlight_name: true
 ---
 
-I am a third-year Ph.D. student at Yonsei University, advised by Professor Joon-sung Yang. My research interests include AI accelerators and deep learning algorithms, with a specific focus on improving accelerator efficiency through techniques such as quantization. Additionally, I have been investigating memory reliability to enhance the fault tolerance of Deep Neural Networks (DNNs).
+<!-- I am a third-year Ph.D. student at Yonsei University, advised by Professor Joon-sung Yang. My research interests include AI accelerators and deep learning algorithms, with a specific focus on improving accelerator efficiency through techniques such as quantization. Additionally, I have been investigating memory reliability to enhance the fault tolerance of Deep Neural Networks (DNNs). -->
+I am a Ph.D. candidate at Yonsei University advised by Professor Joon-Sung Yang. I design AI accelerators and hardware-efficient machine learning techniques such as quantization to reduce latency, boost throughput, and improve energy efficiency. I also study memory reliability to build fault-tolerant deep neural networks (DNNs).
 {style="text-align: justify;"}
