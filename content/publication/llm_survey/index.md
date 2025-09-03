@@ -1,5 +1,5 @@
 ---
-title: "Survey and Evaluation of Converging Architecture in LLMs Based on Footsteps of Operations"
+title: 'Survey and Evaluation of Converging Architecture in LLMs Based on Footsteps of Operations'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
