@@ -17,7 +17,7 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Ph.D. Candidate | AI Accelerators & Computer Architecture
+role: Ph.D. Candidate · AI Accelerators & Computer Architecture
 
 # Organizations/Affiliations to show in About widget
 organizations:
