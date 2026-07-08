@@ -14,7 +14,7 @@ authors:
 #   - 'Equal contribution'
 #   - 'Equal contribution'
 
-date: ''
+date: '2025-07-08T00:00:00Z'
 doi: ''
 
 # Schedule page publish date (NOT publication's date).
@@ -26,8 +26,8 @@ publishDate: '2026-07-08T00:00:00Z'
 publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
-publication: 59th IEEE/ACM International Symposium on Microarchitecture (MICRO)
-publication_short: MICRO'26
+publication: 2026 59th IEEE/ACM International Symposium on Microarchitecture (MICRO)
+publication_short: 2026 59th IEEE/ACM International Symposium on Microarchitecture (MICRO)
 
 abstract: 
 
