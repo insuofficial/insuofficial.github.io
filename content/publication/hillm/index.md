@@ -29,7 +29,7 @@ publication_types: ['paper-conference']
 publication: 2026 59th IEEE/ACM International Symposium on Microarchitecture (MICRO)
 publication_short: 2026 59th IEEE/ACM International Symposium on Microarchitecture (MICRO)
 
-abstract: 
+abstract: 'Scaling large language models (LLMs) with mixture-of-experts (MoE) architectures enables massive model capacity without a proportional increase in per-token computation. However, serving large MoE LLMs on local CPU–GPU systems remains challenging when the expert weights exceed the memory capacity of a single GPU, in which inactive experts must reside in host memory, making PCIe transfers, expert caching, and CPU–GPU scheduling critical performance bottlenecks. In this paper, we present HiLLM, a heterogeneous CPU–GPU inference framework for GPU-memory-constrained local MoE serving. HiLLM jointly manages expert residency, prefetching, and execution placement through an expert-cache architecture, an LTR replacement policy, and asynchronous prefetching with partial expert transfers. HiLLM further uses runtime scheduling and expert sharding to balance CPU execution with PCIe/GPU execution and shorten critical paths. Across diverse MoE LLMs and local CPU–GPU platforms, HiLLM improves throughput over HybriMoE by 1.17× on average and up to 1.43×.'
 
 # Summary. An optional shortened abstract.
 summary: ''
