@@ -17,19 +17,21 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Ph.D. Candidate · AI Accelerators & Computer Architecture
+role: Senior Research Engineer · Memory Systems Research
+# Ph.D. Candidate · AI Accelerators & Computer Architecture
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: DATES Lab @ Yonsei University
-    url: https://dates.yonsei.ac.kr/
+  - name: SK hynix
+  # - name: DATES Lab @ Yonsei University
+  #   url: https://dates.yonsei.ac.kr/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include AI/ML, AI accelerators and memory reliability.
+bio: I am a Senior Research Engineer in Memory Systems Research at SK hynix. During my Ph.D. at Yonsei University, I worked on LLM system optimization, AI accelerators, and memory reliability for fault-tolerant DNNs.
 
 # Interests to show in About widget
 interests:
-  - AI/ML
+  - LLM System Optimization
   - AI Accelerator
   - Memory Reliability
 
@@ -38,7 +40,7 @@ education:
   courses:
     - course: PhD in Electrical and Electronic Engineering
       institution: Yonsei University
-      year: 2026 (Expected)
+      year: 2026
     - course: BS in Electrical and Electronic Engineering
       institution: Yonsei University
       year: 2023
@@ -120,6 +122,6 @@ social:
 highlight_name: true
 ---
 
-<!-- I am a third-year Ph.D. student at Yonsei University, advised by Professor Joon-sung Yang. My research interests include AI accelerators and deep learning algorithms, with a specific focus on improving accelerator efficiency through techniques such as quantization. Additionally, I have been investigating memory reliability to enhance the fault tolerance of Deep Neural Networks (DNNs). -->
-I am a Ph.D. candidate at Yonsei University advised by Professor Joon-Sung Yang. I design AI accelerators and hardware-efficient machine learning techniques such as quantization to reduce latency, boost throughput, and improve energy efficiency. I also study memory reliability to build fault-tolerant deep neural networks (DNNs).
+<!-- I am a Ph.D. candidate at Yonsei University advised by Professor Joon-Sung Yang. I design AI accelerators and hardware-efficient machine learning techniques such as quantization to reduce latency, boost throughput, and improve energy efficiency. I also study memory reliability to build fault-tolerant deep neural networks (DNNs). -->
+I am a Senior Research Engineer in Memory Systems Research at SK hynix. I received my Ph.D. from Yonsei University, where I was advised by Professor Joon-Sung Yang. My Ph.D. research focused on LLM system optimization and AI accelerators, as well as memory reliability for fault-tolerant deep neural networks (DNNs).
 {style="text-align: justify;"}
