@@ -16,7 +16,7 @@ authors:
 #   - 'Equal contribution'
 
 date: '2025-07-28T00:00:00Z'
-doi: ''
+doi: '10.1145/3770743.3804335'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2026-07-08T00:00:00Z'
@@ -45,7 +45,7 @@ featured: true
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: ''
+url_pdf: 'https://dl.acm.org/doi/epdf/10.1145/3770743.3804335'
 url_code: ''
 url_dataset: ''
 url_poster: ''
