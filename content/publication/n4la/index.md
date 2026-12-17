@@ -34,7 +34,7 @@ publication_short: 2027 33rd IEEE International Symposium on High-Performance Co
 abstract:
 
 # Summary. An optional shortened abstract.
-summary: ''
+summary: ' '
 
 tags: []
 
